@@ -4,7 +4,7 @@ import java.util.ArrayList;
 public class Vector 
 {
     private final List<Double> elements;
-    private static final String REGEX_NUMBERS_STRING = "-?\\d+(\\.\\d+)?";
+    private static final String REGEX_PATTERN = "-?\\d+(\\.\\d+)?";
 
     public Vector(String input)
     {
@@ -13,7 +13,7 @@ public class Vector
         for(String num : nums)
         {
             num = num.trim();
-            if(num.matches(REGEX_NUMBERS_STRING))
+            if(num.matches(REGEX_PATTERN))
             {
                 double value = Double.parseDouble(num);
                 elements.add(value);
